@@ -1,0 +1,6 @@
+{
+  "name": "Sonic31",
+  "description": "A 31-band ISO graphic equalizer with system-wide DynamicsProcessing audio engine, spatial sound, custom presets, and Gemini AI preset tuning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
